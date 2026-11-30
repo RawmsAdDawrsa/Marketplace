@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "example_mod",
+      "name": "Example Mod",
+      "category": "MODS",
+      "description": "Short summary shown in the marketplace list.",
+      "manifestPath": "assets/a.json",
+      "versions": {
+        "26.3": {
+          "file": "assets/26.3/a.jar",
+          "sha256": "REPLACE_WITH_SHA256_OF_A_JAR"
+        }
+      }
+    }
+  ]
+}
