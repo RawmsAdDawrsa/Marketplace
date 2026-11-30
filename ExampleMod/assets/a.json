@@ -1,21 +1,17 @@
 {
-  "id": "example_mod",
-  "name": "Example Mod",
+  "id": "xaero_minimap",
+  "name": "Xaero's Minimap",
   "category": "MODS",
-  "description": "Full description of Example Mod and what it adds.",
+  "description": "Displays a configurable minimap in the corner of the screen. Test listing for Marketplace.",
   "media": {
     "type": "SLIDESHOW",
     "intervalSeconds": 4,
-    "slides": [
-      "assets/slide_1.png",
-      "assets/slide_2.png",
-      "assets/slide_3.png"
-    ]
+    "slides": []
   },
   "versions": {
     "26.3": {
-      "file": "assets/26.3/a.jar",
-      "sha256": "REPLACE_WITH_SHA256_OF_A_JAR"
+      "file": "assets/26.3/xaerominimap-neoforge-26.3.0.jar",
+      "sha256": null
     }
   }
 }
