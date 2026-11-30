@@ -5,7 +5,9 @@
       "id": "xaero_minimap",
       "name": "Xaero's Minimap",
       "category": "MODS",
-      "summary": "Test minimap entry for the marketplace.",
+      "published": 1,
+      "summary": "Configurable minimap mod for 26.3.",
+      "description": "Displays a configurable minimap in the corner of the screen.",
       "manifestPath": "assets/a.json",
       "versions": {
         "26.3": {
