@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "example_mod",
-      "name": "Example Mod",
+      "id": "xaero_minimap",
+      "name": "Xaero's Minimap",
       "category": "MODS",
-      "description": "Short summary shown in the marketplace list.",
+      "summary": "Test minimap entry for the marketplace.",
       "manifestPath": "assets/a.json",
       "versions": {
         "26.3": {
-          "file": "assets/26.3/a.jar",
+          "file": "assets/26.3/xaerominimap-neoforge-26.3.0.jar",
           "sha256": null
         }
       }
