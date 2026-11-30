@@ -2,7 +2,7 @@
   "id": "xaero_minimap",
   "name": "Xaero's Minimap",
   "category": "MODS",
-  "published": "1";
+  "published": 1,
   "description": "Displays a configurable minimap in the corner of the screen. Test listing for Marketplace.",
   "media": {
     "type": "SLIDESHOW",
