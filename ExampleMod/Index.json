@@ -10,7 +10,7 @@
       "versions": {
         "26.3": {
           "file": "assets/26.3/a.jar",
-          "sha256": "REPLACE_WITH_SHA256_OF_A_JAR"
+          "sha256": null
         }
       }
     }
