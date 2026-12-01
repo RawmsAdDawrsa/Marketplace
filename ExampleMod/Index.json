@@ -21,7 +21,7 @@
       "id": "skyblock",
       "name": "Skyblock Example",
       "category": "WORLDS",
-      "published": 0,
+      "published": 1,
       "summary": "Configurable minimap mod for 26.3.",
       "description": "idk",
       "manifestPath": "exampleworld/a.json",
