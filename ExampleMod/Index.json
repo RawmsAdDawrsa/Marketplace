@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "homeBannerId": "cool-shader-mod",
   "entries": [
     {
       "id": "xaero_minimap",
