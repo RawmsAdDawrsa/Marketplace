@@ -17,5 +17,20 @@
         }
       }
     }
+    {
+      "id": "skyblock",
+      "name": "Xaero's Minimap",
+      "category": "MODS",
+      "published": 1,
+      "summary": "Configurable minimap mod for 26.3.",
+      "description": "Displays a configurable minimap in the corner of the screen.",
+      "manifestPath": "assets/a.json",
+      "versions": {
+        "26.3": {
+          "file": "assets/26.3/xaerominimap-neoforge-26.3.0.jar",
+          "sha256": null
+        }
+      }
+    }
   ]
 }
