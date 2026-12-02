@@ -30,6 +30,20 @@
           "file": "exampleworld/26.3/LuckySkyBlock_26.3.zip",
           "sha256": null
         }
+      },
+      {
+      "id": "freshresource",
+      "name": "Fresh Resource",
+      "category": "TEXTURES",
+      "published": 1,
+      "summary": "Configurable minimap mod for 26.3.",
+      "description": "idk",
+      "manifestPath": "resourceexample/a.json",
+      "versions": {
+        "26.3": {
+          "file": "resourceexample/26.3/FreshAnimations_v1.11.2_26.1.zip",
+          "sha256": null
+        }
       }
     }
   ]
