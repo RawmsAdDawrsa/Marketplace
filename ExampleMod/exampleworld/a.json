@@ -4,6 +4,7 @@
   "category": "WORLDS",
   "published": 1,
   "description": "Yesssss",
+  "owner": "Apollo Engine",
   "media": {
     "type": "SLIDESHOW",
     "intervalSeconds": 4,
