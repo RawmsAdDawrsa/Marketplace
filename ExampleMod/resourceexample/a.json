@@ -1,1 +1,19 @@
-
+{
+  "id": "freshresource",
+  "name": "Fresh Resource",
+  "category": "TEXTURES",
+  "published": 1,
+  "description": "Yesssss",
+  "owner": "who",
+  "media": {
+    "type": "SLIDESHOW",
+    "intervalSeconds": 4,
+    "slides": []
+  },
+  "versions": {
+    "26.3": {
+      "file": "resourceexample/26.3/FreshAnimations_v1.11.2_26.1.zip",
+      "sha256": null
+    }
+  }
+}
