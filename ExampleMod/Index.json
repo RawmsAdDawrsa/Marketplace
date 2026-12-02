@@ -30,8 +30,9 @@
           "file": "exampleworld/26.3/LuckySkyBlock_26.3.zip",
           "sha256": null
         }
-      },
-      {
+      }
+    },
+    {
       "id": "freshresource",
       "name": "Fresh Resource",
       "category": "TEXTURES",
