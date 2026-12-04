@@ -1,8 +1,72 @@
 {
   "schemaVersion": 1,
+  "homeBannerId": "waystones",
   "homeSideFeaturedIds": [
     "sodium",
     "entity-culling",
     "ferritecore"
+  ],
+  "homeSections": [
+    {
+      "title": "Mods",
+      "assetIds": ["waystones", "sodium", "entity-culling", "ferritecore"]
+    }
+  ],
+  "entries": [
+    {
+      "id": "waystones",
+      "name": "Waystones",
+      "category": "MODS",
+      "published": 1,
+      "summary": "Teleport between activated waystones.",
+      "modrinthId": "LOpKHB2A",
+      "modId": "waystones",
+      "dependencies": ["balm", "shogi"]
+    },
+    {
+      "id": "balm",
+      "name": "Balm",
+      "category": "MODS",
+      "published": 1,
+      "summary": "Shared library required by Waystones.",
+      "modId": "balm",
+      "modrinthId": "MBAkmtvl"
+    },
+    {
+      "id": "shogi",
+      "name": "Shogi",
+      "category": "MODS",
+      "published": 1,
+      "summary": "Shared library required by Waystones.",
+      "modId": "shogi",
+      "modrinthId": "bi4iCmsw"
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "category": "MODS",
+      "published": 1,
+      "summary": "Rendering optimization mod.",
+      "modId": "sodium",
+      "modrinthId": "AANobbMI"
+    },
+    {
+      "id": "entity-culling",
+      "name": "Entity Culling",
+      "category": "MODS",
+      "published": 1,
+      "summary": "Skips rendering hidden entities.",
+      "modId": "entityculling",
+      "modrinthId": "NNAgCjsB"
+    },
+    {
+      "id": "ferritecore",
+      "name": "FerriteCore",
+      "category": "MODS",
+      "published": 1,
+      "summary": "Reduces memory usage.",
+      "modId": "ferritecore",
+      "modrinthId": "uXXizFIs"
+    }
   ]
 }
